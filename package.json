@@ -1,0 +1,33 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "NODE_ENV=development node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/israelcobo1/ia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/israelcobo1/ia/issues"
+  },
+  "homepage": "https://github.com/israelcobo1/ia#readme",
+  "dependencies": {
+    "@google-cloud/vision": "^5.3.4",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "googleapis": "^165.0.0",
+    "node-fetch": "^3.3.2",
+    "pdf-parse": "^2.4.5",
+    "tesseract.js": "^6.0.1",
+    "twilio": "^5.10.4"
+  }
+}
